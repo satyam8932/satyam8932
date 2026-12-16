@@ -6,9 +6,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=1800&color=F7BD40&center=true&vCenter=true&width=880&height=48&lines=Backend+and+Platform+Engineer;Ex+Founding+Engineer+%40+DripPilot;Backends+that+are+not+allowed+to+fall+over;Voice+agents%2C+LLM+pipelines%2C+and+the+glue+between+them">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=1800&color=B4530F&center=true&vCenter=true&width=880&height=48&lines=Backend+and+Platform+Engineer;Ex+Founding+Engineer+%40+DripPilot;Backends+that+are+not+allowed+to+fall+over;Voice+agents%2C+LLM+pipelines%2C+and+the+glue+between+them">
-    <img alt="Backend and platform engineer" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=1800&color=F7BD40&center=true&vCenter=true&width=880&height=48&lines=Backend+and+Platform+Engineer;Ex+Founding+Engineer+%40+DripPilot;Backends+that+are+not+allowed+to+fall+over;Voice+agents%2C+LLM+pipelines%2C+and+the+glue+between+them">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=1800&color=F7BD40&center=true&vCenter=true&width=880&height=48&lines=Backend+and+Platform+Engineer;SDE+%40+Axis+Securities;Ex+Founding+Engineer+%40+DripPilot;Backends+that+are+not+allowed+to+fall+over;Voice+agents%2C+LLM+pipelines%2C+and+the+glue+between+them">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=1800&color=B4530F&center=true&vCenter=true&width=880&height=48&lines=Backend+and+Platform+Engineer;SDE+%40+Axis+Securities;Ex+Founding+Engineer+%40+DripPilot;Backends+that+are+not+allowed+to+fall+over;Voice+agents%2C+LLM+pipelines%2C+and+the+glue+between+them">
+    <img alt="Backend and platform engineer, SDE at Axis Securities" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=1800&color=F7BD40&center=true&vCenter=true&width=880&height=48&lines=Backend+and+Platform+Engineer;SDE+%40+Axis+Securities;Ex+Founding+Engineer+%40+DripPilot;Backends+that+are+not+allowed+to+fall+over;Voice+agents%2C+LLM+pipelines%2C+and+the+glue+between+them">
   </picture>
 </p>
 

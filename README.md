@@ -16,7 +16,7 @@
   <img alt="Currently SDE at Axis Securities" src="https://img.shields.io/badge/Now-SDE%20%40%20Axis%20Securities-02061C?style=flat-square&labelColor=E0160A">
   <img alt="Based in India, UTC+5:30" src="https://img.shields.io/badge/Based-India,%20UTC%2B5:30-02061C?style=flat-square&labelColor=94AFC0">
   <img alt="Microsoft Certified Azure AI Engineer" src="https://img.shields.io/badge/Certified-Azure%20AI%20Engineer-02061C?style=flat-square&labelColor=F7BD40">
-  <img alt="Freelance 2023 to 2025, Top Rated on Upwork with 100 percent job success" src="https://img.shields.io/badge/Freelance%202023%20to%202025-Top%20Rated,%20100%25%20JSS-02061C?style=flat-square&labelColor=2289B6">
+  <!-- <img alt="Freelance 2023 to 2025, Top Rated on Upwork with 100 percent job success" src="https://img.shields.io/badge/Freelance%202023%20to%202025-Top%20Rated,%20100%25%20JSS-02061C?style=flat-square&labelColor=2289B6"> -->
   <img alt="55 plus clients shipped" src="https://img.shields.io/badge/Shipped-55%2B%20clients-02061C?style=flat-square&labelColor=94AFC0">
 </p>
 
